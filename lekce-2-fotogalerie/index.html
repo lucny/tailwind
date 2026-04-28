@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SŠPU Opava | Fotogalerie</title>
+  <link rel="stylesheet" href="../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <header class="bg-indigo-700 text-white shadow-lg">
+    <nav class="container mx-auto flex items-center justify-between px-4 py-4" aria-label="Hlavní navigace">
+      <a href="#" class="text-lg font-bold tracking-wide">SŠPU Opava</a>
+      <ul class="hidden gap-6 text-sm md:flex">
+        <li><a href="#" class="transition hover:text-indigo-200">Domů</a></li>
+        <li><a href="#" class="transition hover:text-indigo-200">O škole</a></li>
+        <li><a href="#" class="font-semibold text-indigo-100">Galerie</a></li>
+        <li><a href="#" class="transition hover:text-indigo-200">Novinky</a></li>
+        <li><a href="#" class="transition hover:text-indigo-200">Kontakt</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero sekce využívá lokální fotografii s tmavým overlay -->
+    <section class="relative isolate overflow-hidden">
+      <img src="../assets/images/skola-big04.jpg" alt="Panorama školy" class="h-72 w-full object-cover sm:h-96">
+      <div class="absolute inset-0 bg-black/50"></div>
+      <div class="absolute inset-0 flex items-center">
+        <div class="container mx-auto px-4 text-white">
+          <h1 class="text-3xl font-extrabold sm:text-5xl">Fotogalerie školy</h1>
+          <p class="mt-3 max-w-2xl text-sm text-slate-100 sm:text-base">Prohlédněte si naši školu a její okolí objektivem fotoaparátu.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mx-auto px-4 py-8">
+      <h2 class="text-xl font-bold text-slate-900">Kategorie galerie</h2>
+      <div class="mt-4 flex flex-wrap gap-3">
+        <button type="button" class="rounded-full bg-indigo-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-500">Všechny fotografie</button>
+        <button type="button" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow transition hover:bg-indigo-50">Budovy</button>
+        <button type="button" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow transition hover:bg-indigo-50">Interiéry</button>
+        <button type="button" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow transition hover:bg-indigo-50">Okolí</button>
+        <button type="button" class="rounded-full bg-white px-4 py-2 text-sm font-semibold text-slate-700 shadow transition hover:bg-indigo-50">Detail</button>
+      </div>
+
+      <!-- Galerie: group + hover efekty + gradientní overlay -->
+      <section class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4" aria-label="Fotografie školy">
+        <article class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-lg">
+          <img src="../assets/images/skola-small01.jpg" alt="Hlavní budova školy" class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
+            <h3 class="font-semibold">Hlavní budova školy</h3>
+            <p class="text-sm text-white/80">Školní fotogalerie</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-lg">
+          <img src="../assets/images/skola-small02.jpg" alt="Pohled přes park" class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
+            <h3 class="font-semibold">Pohled přes park</h3>
+            <p class="text-sm text-white/80">Školní fotogalerie</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-lg">
+          <img src="../assets/images/skola-small03.jpg" alt="Historická fasáda" class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
+            <h3 class="font-semibold">Historická fasáda</h3>
+            <p class="text-sm text-white/80">Školní fotogalerie</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-lg">
+          <img src="../assets/images/skola-small04.jpg" alt="Areál školy" class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
+            <h3 class="font-semibold">Areál školy</h3>
+            <p class="text-sm text-white/80">Školní fotogalerie</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-lg">
+          <img src="../assets/images/skola-small05.jpg" alt="Školní dvůr" class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
+            <h3 class="font-semibold">Školní dvůr</h3>
+            <p class="text-sm text-white/80">Školní fotogalerie</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-lg">
+          <img src="../assets/images/skola-small06.jpg" alt="Vstupní označení školy" class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
+            <h3 class="font-semibold">Vstupní označení školy</h3>
+            <p class="text-sm text-white/80">Školní fotogalerie</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-lg">
+          <img src="../assets/images/skola-small07.jpg" alt="Budova a okolí" class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
+            <h3 class="font-semibold">Budova a okolí</h3>
+            <p class="text-sm text-white/80">Školní fotogalerie</p>
+          </div>
+        </article>
+
+        <article class="group relative overflow-hidden rounded-2xl bg-slate-200 shadow-lg">
+          <img src="../assets/images/skola-small08.jpg" alt="Školní zahrada" class="aspect-[4/3] w-full object-cover transition duration-300 group-hover:scale-105">
+          <div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent p-4 text-white">
+            <h3 class="font-semibold">Školní zahrada</h3>
+            <p class="text-sm text-white/80">Školní fotogalerie</p>
+          </div>
+        </article>
+      </section>
+    </section>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-200">
+    <div class="container mx-auto grid gap-8 px-4 py-10 md:grid-cols-3">
+      <section>
+        <h2 class="text-lg font-semibold text-white">SŠPU Opava</h2>
+        <p class="mt-3 text-sm text-slate-400">Střední škola s důrazem na moderní technologie a praktickou výuku.</p>
+      </section>
+      <nav aria-label="Rychlé odkazy">
+        <h2 class="text-lg font-semibold text-white">Rychlé odkazy</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="#" class="transition hover:text-indigo-300">Přijímací řízení</a></li>
+          <li><a href="#" class="transition hover:text-indigo-300">Studijní obory</a></li>
+          <li><a href="#" class="transition hover:text-indigo-300">Kalendář akcí</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="text-lg font-semibold text-white">Kontakt</h2>
+        <p class="mt-3 text-sm text-slate-400">info@sspu-opava.cz<br>+420 555 123 456</p>
+      </section>
+    </div>
+    <p class="border-t border-slate-800 px-4 py-4 text-center text-xs text-slate-500">© 2026 SŠPU Opava. Všechna práva vyhrazena.</p>
+  </footer>
+</body>
+</html>

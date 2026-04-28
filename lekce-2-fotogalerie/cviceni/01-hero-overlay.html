@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 01 – Hero overlay</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit relative/absolute/inset-0 vrstvení a overlay techniku.
+
+    ÚKOLY:
+    1) Nastav hero sekci s relative a overflow-hidden.
+    2) Přidej absolutní overlay s bg-black/50 přes celý obsah (inset-0).
+    3) Postav text nad overlay pomocí absolute.
+    4) Pokaždé když změníš overlay barvu, měl by být text čitelný.
+  -->
+  <main>
+    <section class="h-96 bg-cover bg-center bg-slate-400">
+      <!--
+        Máš v rukou:
+        - <div class="???"> pro hero sekci
+        - <img class="???"> na pozadí
+        - <div class="???"> pro tmavý overlay
+        - <div class="???"> pro text
+      -->
+      <img src="../../assets/images/skola-big01.jpg" alt="Hero fotka školy" class="h-full w-full object-cover">
+      
+      <!-- Tmavý overlay jde tady -->
+      
+      <!-- Text přes overlay -->
+      <div class="flex items-center justify-center">
+        <div class="text-center text-white">
+          <h1 class="text-4xl font-extrabold">Školní fotogalerie</h1>
+          <p class="mt-2 text-slate-100">Nejlepší momenty ze školy</p>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

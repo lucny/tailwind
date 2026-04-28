@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 04 – Overlay s textem</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit absolutní text overlay s gradientem pro čitelnost.
+
+    ÚKOLY:
+    1) Postav absolutní popisek nad obrázkem dole.
+    2) Popisku nastav bg-gradient-to-t from-black/70 to-transparent.
+    3) Text musí mít padding a white barvu.
+    4) Zkus: absolute inset-x-0 bottom-0
+  -->
+  <main class="container mx-auto max-w-4xl px-4 py-10">
+    <h1 class="mb-6 text-3xl font-extrabold text-slate-900">Fotky s popiskem</h1>
+
+    <section class="grid gap-4 md:grid-cols-2">
+      <!-- Foto 1 -->
+      <article class="rounded-2xl overflow-hidden">
+        <div class="">
+          <img src="../../assets/images/skola-big01.jpg" alt="Foto školy" class="h-56 w-full object-cover">
+          
+          <!-- Popisek jde tady -->
+          <!-- Zadání: absolute, inset-x-0, bottom-0, gradient background -->
+          
+        </div>
+      </article>
+
+      <!-- Foto 2 -->
+      <article class="rounded-2xl overflow-hidden">
+        <div class="">
+          <img src="../../assets/images/skola-big02.jpg" alt="Foto školy" class="h-56 w-full object-cover">
+          
+          <!-- Popisek jde tady -->
+          
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

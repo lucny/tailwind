@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 05 – Komplexní fotogalerie</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <!--
+    CÍL CVIČENÍ:
+    Kombinace všech technik: overlay, group-hover, aspect ratio, grid.
+
+    ÚKOLY:
+    1) Postav hero s overlay a textem.
+    2) Pod herem galerie s grid (md:grid-cols-2, lg:grid-cols-4).
+    3) Každou kartu s group, aspect-ratio, object-cover a hover:scale effect.
+    4) Přidej absolutní popisek s gradientem na každou fotku.
+  -->
+  <header>
+    <section class="h-80 relative overflow-hidden">
+      <img src="../../assets/images/skola-big01.jpg" alt="Hero" class="h-full w-full object-cover">
+      <div class="absolute inset-0 bg-black/40"></div>
+      <div class="absolute inset-0 flex items-center justify-center">
+        <div class="text-center text-white">
+          <h1 class="text-4xl font-extrabold">Fotogalerie 2026</h1>
+          <p class="mt-2 text-slate-100">Momenty ze školního života</p>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main class="container mx-auto max-w-6xl px-4 py-10">
+    <section class="grid gap-4 sm:grid-cols-2">
+      <!-- Vzor karty – doplň utility třídy -->
+      <article class="">
+        <div class="">
+          <img src="../../assets/images/skola-small01.jpg" alt="Foto" class="">
+          
+          <!-- Popisek jde tady s gradientem -->
+          
+        </div>
+      </article>
+      <!-- Opakuj tento vzor pro dalších 7 fotek (skola-small02.jpg až small08.jpg) -->
+    </section>
+  </main>
+</body>
+</html>

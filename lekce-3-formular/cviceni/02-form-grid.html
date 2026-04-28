@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 02 – Form grid</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit grid v formuláři s col-span a breakpointy.
+
+    ÚKOLY:
+    1) Form nastav jako grid s gap-4 a md:grid-cols-2.
+    2) Jméno a příjmení: col-span-1 (standardní).
+    3) E-mail: md:col-span-2 (přes oba sloupce).
+    4) Button group: md:col-span-2.
+  -->
+  <main class="container mx-auto max-w-2xl px-4 py-10">
+    <p class="mb-6 text-xs font-semibold uppercase tracking-wide text-emerald-600">Cvičení 02</p>
+    <h1 class="mb-4 text-3xl font-extrabold text-slate-900">Form grid layout</h1>
+
+    <form class="rounded-2xl bg-white p-6 shadow-md">
+      <!-- Jméno a příjmení vedle sebe -->
+      <div class="">
+        <label for="jmeno" class="block font-medium text-slate-700">Jméno</label>
+        <input id="jmeno" type="text" placeholder="Jméno" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200">
+      </div>
+      <div class="">
+        <label for="prijmeni" class="block font-medium text-slate-700">Příjmení</label>
+        <input id="prijmeni" type="text" placeholder="Příjmení" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200">
+      </div>
+
+      <!-- E-mail přes oba sloupce -->
+      <div class="">
+        <label for="email" class="block font-medium text-slate-700">E-mailová adresa</label>
+        <input id="email" type="email" placeholder="vase@email.cz" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200">
+      </div>
+
+      <!-- Tlačítka přes oba sloupce -->
+      <div class="">
+        <button type="submit" class="rounded-lg bg-emerald-600 px-4 py-2 font-semibold text-white transition hover:bg-emerald-500">Poslat</button>
+        <button type="reset" class="ml-2 rounded-lg border border-slate-300 px-4 py-2 font-semibold text-slate-700 transition hover:bg-slate-100">Zrušit</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

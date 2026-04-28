@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Magazín</title>
+  <link rel="stylesheet" href="../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <header class="bg-slate-900 text-slate-100 shadow-lg">
+    <nav class="container mx-auto flex items-center justify-between px-4 py-4" aria-label="Hlavní navigace">
+      <a href="#" class="text-xl font-bold tracking-wide text-white transition hover:text-blue-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">IT Magazín</a>
+      <ul class="hidden gap-6 text-sm md:flex">
+        <li><a href="#" class="transition hover:text-blue-300">Domů</a></li>
+        <li><a href="#" class="transition hover:text-blue-300">Články</a></li>
+        <li><a href="#" class="transition hover:text-blue-300">Kategorie</a></li>
+        <li><a href="#" class="transition hover:text-blue-300">O nás</a></li>
+        <li><a href="#" class="transition hover:text-blue-300">Kontakt</a></li>
+      </ul>
+      <button type="button" class="rounded-lg bg-slate-800 px-3 py-2 text-sm transition hover:bg-blue-600 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300" aria-label="Vyhledat články">
+        Vyhledat
+      </button>
+    </nav>
+  </header>
+
+  <main class="container mx-auto max-w-6xl px-4 py-8">
+    <!-- Hero používá mobile-first grid a modré akcenty pro hlavní článek -->
+    <section class="grid gap-6 rounded-2xl bg-white p-6 shadow-md md:grid-cols-2 md:items-center">
+      <article>
+        <p class="inline-flex rounded-full bg-blue-100 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-blue-700">Hlavní článek</p>
+        <h1 class="mt-4 text-3xl font-extrabold text-slate-900 sm:text-4xl">Budoucnost umělé inteligence v roce 2025</h1>
+        <p class="mt-3 text-slate-600">AI mění způsob, jak vyvíjíme software, analyzujeme data i řídíme digitální produkty. Podívejte se na trendy, které budou formovat příští roky.</p>
+        <a href="#" class="mt-5 inline-flex rounded-xl bg-blue-600 px-5 py-3 font-semibold text-white shadow-md transition hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">Číst dál</a>
+      </article>
+      <div class="rounded-2xl bg-gradient-to-br from-blue-500 via-indigo-500 to-slate-900 p-6 text-white shadow-lg">
+        <h2 class="text-lg font-semibold">AI Insight</h2>
+        <p class="mt-2 text-sm text-blue-100">Vizuální box nahrazující grafiku: neurální sítě, automatizace procesů a etika ve vývoji.</p>
+        <div class="mt-6 grid grid-cols-2 gap-3 text-center text-xs">
+          <div class="rounded-lg bg-white/10 p-3">LLM</div>
+          <div class="rounded-lg bg-white/10 p-3">Data</div>
+          <div class="rounded-lg bg-white/10 p-3">Cloud</div>
+          <div class="rounded-lg bg-white/10 p-3">Bezpečnost</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hlavní obsah + sidebar: na desktopu 3 sloupce, obsah zabírá 2 -->
+    <section class="mt-8 grid gap-8 lg:grid-cols-3">
+      <div class="space-y-8 lg:col-span-2">
+        <section aria-labelledby="nejnovejsi-clanky">
+          <h2 id="nejnovejsi-clanky" class="text-2xl font-bold text-slate-900">Nejnovější články</h2>
+          <div class="mt-4 grid gap-6 md:grid-cols-2">
+            <article class="overflow-hidden rounded-2xl bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+              <img src="../assets/images/skola-big01.jpg" alt="Ilustrační náhled článku o kyberbezpečnosti" class="h-44 w-full object-cover">
+              <div class="p-5">
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Bezpečnost</p>
+                <h3 class="mt-2 text-lg font-semibold text-slate-900">Zero Trust: nový standard ochrany sítí</h3>
+                <p class="mt-2 text-sm text-slate-600">Proč tradiční perimetrická bezpečnost nestačí a jak zavést moderní model důvěry.</p>
+                <p class="mt-4 text-xs text-slate-500">12. 4. 2026 · 6 min čtení</p>
+              </div>
+            </article>
+
+            <article class="overflow-hidden rounded-2xl bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl">
+              <img src="../assets/images/skola-big02.jpg" alt="Ilustrační náhled článku o datové analytice" class="h-44 w-full object-cover">
+              <div class="p-5">
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Data</p>
+                <h3 class="mt-2 text-lg font-semibold text-slate-900">Datová analytika bez chaosu</h3>
+                <p class="mt-2 text-sm text-slate-600">Nástroje, které vám pomohou sledovat metriky produktu a správně číst souvislosti.</p>
+                <p class="mt-4 text-xs text-slate-500">10. 4. 2026 · 5 min čtení</p>
+              </div>
+            </article>
+
+            <article class="overflow-hidden rounded-2xl bg-white shadow-md transition hover:-translate-y-1 hover:shadow-xl md:col-span-2">
+              <img src="../assets/images/skola-big03.jpg" alt="Ilustrační náhled článku o cloudových technologiích" class="h-52 w-full object-cover">
+              <div class="p-5">
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Cloud</p>
+                <h3 class="mt-2 text-lg font-semibold text-slate-900">Hybridní cloud v praxi: co funguje ve školních projektech</h3>
+                <p class="mt-2 text-sm text-slate-600">Kombinace lokální infrastruktury a cloudových služeb pomáhá týmům škálovat i testovat nové nápady.</p>
+                <p class="mt-4 text-xs text-slate-500">8. 4. 2026 · 7 min čtení</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section aria-labelledby="dalsi-clanky" class="rounded-2xl bg-white p-6 shadow-md">
+          <h2 id="dalsi-clanky" class="text-xl font-bold text-slate-900">Další zajímavé články</h2>
+          <ul class="mt-4 space-y-4">
+            <li>
+              <a href="#" class="flex items-center gap-4 rounded-xl p-2 transition hover:bg-slate-100">
+                <img src="../assets/images/skola-small01.jpg" alt="Náhled článku o UX" class="h-16 w-24 rounded-lg object-cover">
+                <span class="font-medium text-slate-700">UX trendy pro webové aplikace ve vzdělávání</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="flex items-center gap-4 rounded-xl p-2 transition hover:bg-slate-100">
+                <img src="../assets/images/skola-small02.jpg" alt="Náhled článku o automatizaci" class="h-16 w-24 rounded-lg object-cover">
+                <span class="font-medium text-slate-700">Automatizace testování: od unit testů po CI/CD</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="flex items-center gap-4 rounded-xl p-2 transition hover:bg-slate-100">
+                <img src="../assets/images/skola-small03.jpg" alt="Náhled článku o frontend vývoji" class="h-16 w-24 rounded-lg object-cover">
+                <span class="font-medium text-slate-700">Co se učit v roce 2026 jako junior frontend vývojář</span>
+              </a>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <aside class="space-y-6" aria-label="Postranní panel">
+        <section class="rounded-2xl bg-white p-6 shadow-md">
+          <h2 class="text-lg font-bold text-slate-900">Kategorie</h2>
+          <ul class="mt-4 space-y-3 text-sm text-slate-700">
+            <li class="flex justify-between"><span>AI a strojové učení</span><span class="font-semibold text-blue-600">24</span></li>
+            <li class="flex justify-between"><span>Kyberbezpečnost</span><span class="font-semibold text-blue-600">18</span></li>
+            <li class="flex justify-between"><span>Databáze</span><span class="font-semibold text-blue-600">13</span></li>
+            <li class="flex justify-between"><span>Cloud</span><span class="font-semibold text-blue-600">16</span></li>
+            <li class="flex justify-between"><span>Frontend</span><span class="font-semibold text-blue-600">21</span></li>
+          </ul>
+        </section>
+
+        <section class="rounded-2xl bg-white p-6 shadow-md">
+          <h2 class="text-lg font-bold text-slate-900">Nejčtenější</h2>
+          <ol class="mt-4 space-y-3 text-sm text-slate-700">
+            <li><a href="#" class="transition hover:text-blue-600">Jak začít s Pythonem a AI projekty</a></li>
+            <li><a href="#" class="transition hover:text-blue-600">5 kroků pro lepší návrh API</a></li>
+            <li><a href="#" class="transition hover:text-blue-600">Mikroslužby vs. monolit v roce 2026</a></li>
+            <li><a href="#" class="transition hover:text-blue-600">Novinky v TypeScriptu</a></li>
+          </ol>
+        </section>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="mt-10 bg-slate-900 text-slate-200">
+    <div class="container mx-auto grid gap-8 px-4 py-10 md:grid-cols-3">
+      <section>
+        <h2 class="text-lg font-semibold text-white">IT Magazín</h2>
+        <p class="mt-3 text-sm text-slate-300">Praktické články o vývoji, datech, bezpečnosti a moderních technologiích pro studenty i profesionály.</p>
+      </section>
+      <nav aria-label="Odkazy v patičce">
+        <h2 class="text-lg font-semibold text-white">Rychlé odkazy</h2>
+        <ul class="mt-3 space-y-2 text-sm">
+          <li><a href="#" class="transition hover:text-blue-300">Archiv článků</a></li>
+          <li><a href="#" class="transition hover:text-blue-300">Redakce</a></li>
+          <li><a href="#" class="transition hover:text-blue-300">Podmínky použití</a></li>
+        </ul>
+      </nav>
+      <section>
+        <h2 class="text-lg font-semibold text-white">Newsletter</h2>
+        <form action="#" class="mt-3 space-y-3">
+          <label for="newsletter-email" class="block text-sm">E-mailová adresa</label>
+          <input id="newsletter-email" name="newsletter-email" type="email" placeholder="vas@email.cz" class="w-full rounded-lg border border-slate-600 bg-slate-800 px-3 py-2 text-slate-100 outline-none transition focus:border-blue-400 focus:ring-2 focus:ring-blue-300">
+          <button type="submit" class="rounded-lg bg-blue-600 px-4 py-2 font-semibold text-white transition hover:bg-blue-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-300">Odebírat</button>
+        </form>
+      </section>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 04 – Karty a hover efekty</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit kartu s obrázkem, overflow-hidden, object-cover a hover animaci.
+
+    ÚKOLY:
+    1) Každé kartě nastav rounded-2xl, shadow-md a overflow-hidden.
+    2) Přidej hover efekt: mírné zvednutí a větší stín.
+    3) Obrázkům nastav stejnou výšku a object-cover.
+    4) Doplň plynulý transition efekt.
+  -->
+  <main class="container mx-auto max-w-6xl px-4 py-10">
+    <h1 class="text-3xl font-extrabold text-slate-900">Karty článků</h1>
+
+    <section class="mt-6 grid gap-6 md:grid-cols-2">
+      <article class="bg-white">
+        <img src="../../assets/images/skola-big01.jpg" alt="Ilustrační obrázek článku" class="w-full">
+        <div class="p-5">
+          <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Bezpečnost</p>
+          <h2 class="mt-2 text-lg font-semibold text-slate-900">Zero Trust ve školách</h2>
+          <p class="mt-2 text-sm text-slate-600">Praktické kroky pro bezpečnější síť.</p>
+        </div>
+      </article>
+
+      <article class="bg-white">
+        <img src="../../assets/images/skola-big02.jpg" alt="Ilustrační obrázek článku" class="w-full">
+        <div class="p-5">
+          <p class="text-xs font-semibold uppercase tracking-wide text-blue-600">Data</p>
+          <h2 class="mt-2 text-lg font-semibold text-slate-900">Datová analytika bez chaosu</h2>
+          <p class="mt-2 text-sm text-slate-600">Jak sledovat metriky, které dávají smysl.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

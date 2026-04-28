@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 03 – Layout se sidebar</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit hlavní layout "obsah + sidebar" pomocí lg:grid-cols-3 a lg:col-span-2.
+
+    ÚKOLY:
+    1) Celý layout nastav jako grid s mezerou 8.
+    2) Hlavní obsah má na lg zabrat 2 sloupce.
+    3) Sidebar má být ve třetím sloupci a mít oddělené boxy.
+    4) Na mobilu musí být části pod sebou bez přetékání.
+  -->
+  <main class="container mx-auto max-w-6xl px-4 py-10">
+    <section class="">
+      <section class="space-y-6">
+        <article class="rounded-2xl bg-white p-6 shadow-md">
+          <h1 class="text-2xl font-bold text-slate-900">Hlavní článek týdne</h1>
+          <p class="mt-3 text-slate-600">Tady procvičuj hlavní obsahovou oblast.</p>
+        </article>
+
+        <article class="rounded-2xl bg-white p-6 shadow-md">
+          <h2 class="text-xl font-bold text-slate-900">Další články</h2>
+          <ul class="mt-3 space-y-2 text-slate-700">
+            <li>Jak navrhovat API</li>
+            <li>Základy monitoringu</li>
+            <li>Testování ve frontendu</li>
+          </ul>
+        </article>
+      </section>
+
+      <aside class="space-y-4">
+        <section class="rounded-2xl bg-white p-5 shadow-md">
+          <h2 class="text-lg font-bold text-slate-900">Kategorie</h2>
+          <ul class="mt-3 space-y-2 text-sm text-slate-700">
+            <li>AI a strojové učení</li>
+            <li>Bezpečnost</li>
+            <li>Cloud</li>
+          </ul>
+        </section>
+
+        <section class="rounded-2xl bg-white p-5 shadow-md">
+          <h2 class="text-lg font-bold text-slate-900">Nejčtenější</h2>
+          <ol class="mt-3 space-y-2 text-sm text-slate-700">
+            <li>Jak začít s TypeScriptem</li>
+            <li>Novinky ve frameworkách</li>
+          </ol>
+        </section>
+      </aside>
+    </section>
+  </main>
+</body>
+</html>

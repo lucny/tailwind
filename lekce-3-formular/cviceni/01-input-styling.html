@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 01 – Input styling</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit základní styling input polí a focus stavy.
+
+    ÚKOLY:
+    1) Input polím nastav: border, rounded-lg, px-4, py-2, w-full.
+    2) Přidej focus:border-emerald-500 a focus:ring-2 focus:ring-emerald-200.
+    3) Přidej transition pro plynulou změnu.
+    4) Label styluj jako font-medium a text-slate-700.
+  -->
+  <main class="container mx-auto max-w-2xl px-4 py-10">
+    <p class="mb-6 text-xs font-semibold uppercase tracking-wide text-emerald-600">Cvičení 01</p>
+    <h1 class="mb-4 text-3xl font-extrabold text-slate-900">Stylování vstupů</h1>
+
+    <form class="space-y-4 rounded-2xl bg-white p-6 shadow-md">
+      <div>
+        <label for="jmeno" class="">Jméno</label>
+        <input id="jmeno" type="text" placeholder="Zadej jméno" class="">
+      </div>
+
+      <div>
+        <label for="email" class="">E-mail</label>
+        <input id="email" type="email" placeholder="vase@email.cz" class="">
+      </div>
+
+      <div>
+        <label for="zprava" class="">Zpráva</label>
+        <textarea id="zprava" placeholder="Napiš něco..." class=""></textarea>
+      </div>
+
+      <button type="submit" class="rounded-lg bg-emerald-600 px-5 py-2 font-semibold text-white transition hover:bg-emerald-500">Odeslat</button>
+    </form>
+  </main>
+</body>
+</html>

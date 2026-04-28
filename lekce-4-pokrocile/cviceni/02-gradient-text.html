@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 02 – Gradient text</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-950 text-white">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit gradientní text: bg-gradient-to-r, from-*, via-*, to-*, bg-clip-text, text-transparent.
+
+    ÚKOLY:
+    1) Vyber tři barvy (např. violet, cyan, emerald).
+    2) Nastav bg-gradient-to-r (vpravo), nebo -to-b (dolů).
+    3) Přidej bg-clip-text a text-transparent k <span>.
+    4) Zkus různé kombinace barev a směrů.
+  -->
+  <main class="container mx-auto max-w-4xl px-4 py-10">
+    <h1 class="text-4xl font-extrabold leading-tight">
+      Inspirujeme budoucí
+      <span class="">
+        IT profesionály
+      </span>
+    </h1>
+    <p class="mt-4 max-w-2xl text-xl text-slate-300">Praktická výuka, reálné projekty a moderní technologie pro novou generaci vývojářů.</p>
+
+    <section class="mt-10 grid gap-6 md:grid-cols-2">
+      <article class="rounded-2xl bg-slate-900 p-6">
+        <h2 class="">
+          <span class="">
+            AI
+          </span>
+          Learning
+        </h2>
+        <p class="mt-2 text-slate-300">Inovativní přístup k výuce programování.</p>
+      </article>
+
+      <article class="rounded-2xl bg-slate-900 p-6">
+        <h2 class="">
+          <span class="">
+            Cloud Native
+          </span>
+          Technologie
+        </h2>
+        <p class="mt-2 text-slate-300">Výuka moderních cloudových řešení.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 02 – Responzivní grid</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit grid, gap, breakpointy a col-span.
+
+    ÚKOLY:
+    1) Na md breakpointu nastav 2 sloupce, na lg 3 sloupce.
+    2) Poslední karta má na desktopu zabrat 2 sloupce.
+    3) U všech karet doplň jednotné odsazení a zaoblení.
+    4) Přidej hover efekt změny pozadí na každé kartě.
+  -->
+  <main class="container mx-auto max-w-5xl px-4 py-10">
+    <header class="mb-6">
+      <h1 class="text-3xl font-extrabold text-slate-900">Responzivní sekce článků</h1>
+      <p class="mt-2 text-slate-600">Doplň třídy tak, aby se layout choval jako v lekci 1.</p>
+    </header>
+
+    <section class="grid gap-4">
+      <article class="bg-white">
+        <h2 class="text-lg font-semibold text-slate-900">AI ve výuce</h2>
+        <p class="mt-2 text-sm text-slate-600">Jak učitelům pomáhají asistivní nástroje.</p>
+      </article>
+      <article class="bg-white">
+        <h2 class="text-lg font-semibold text-slate-900">Kyberbezpečnost</h2>
+        <p class="mt-2 text-sm text-slate-600">Pravidla silných hesel a MFA.</p>
+      </article>
+      <article class="bg-white">
+        <h2 class="text-lg font-semibold text-slate-900">Datová analytika</h2>
+        <p class="mt-2 text-sm text-slate-600">Metriky, které dávají smysl.</p>
+      </article>
+      <article class="bg-white">
+        <h2 class="text-lg font-semibold text-slate-900">Cloud</h2>
+        <p class="mt-2 text-sm text-slate-600">Výhody hybridní infrastruktury.</p>
+      </article>
+      <article class="bg-white">
+        <h2 class="text-lg font-semibold text-slate-900">Frontend trendy 2026</h2>
+        <p class="mt-2 text-sm text-slate-600">Vývoj nástrojů a moderní workflow.</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

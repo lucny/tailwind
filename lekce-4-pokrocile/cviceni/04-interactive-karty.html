@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 04 – Interaktivní karty</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-950 text-white">
+  <!--
+    CÍL CVIČENÍ:
+    Procvičit hover a focus interakce: scale, shadow, barva.
+
+    ÚKOLY:
+    1) Kartě přidej transition.
+    2) Přidej hover:scale-105 a hover:shadow-2xl.
+    3) Buttonu: hover:bg-violet-600, focus-visible:ring-2, focus-visible:ring-violet-400.
+    4) Ověř, že se všechno chová plynule.
+  -->
+  <main class="container mx-auto max-w-4xl px-4 py-10">
+    <h1 class="text-4xl font-extrabold text-white">Interaktivní komponenty</h1>
+
+    <section class="mt-10 grid gap-6 md:grid-cols-2">
+      <!-- Karta 1 -->
+      <article class="rounded-2xl bg-slate-900 p-6 shadow-lg">
+        <h2 class="text-lg font-semibold text-white">Karta s hover</h2>
+        <p class="mt-2 text-slate-300">Najedoukej na kartu a pozoruj efekt.</p>
+        <button class="mt-4 rounded-lg px-4 py-2 font-semibold text-white">Klikni sem</button>
+      </article>
+
+      <!-- Karta 2 -->
+      <article class="rounded-2xl bg-slate-900 p-6 shadow-lg">
+        <h2 class="text-lg font-semibold text-white">Druhá karta</h2>
+        <p class="mt-2 text-slate-300">Stejné efekty, stejné dovednosti.</p>
+        <button class="mt-4 rounded-lg px-4 py-2 font-semibold text-white">Tlačítko</button>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
