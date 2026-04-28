@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 04 – Validace (ŘEŠENÍ)</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <main class="container mx-auto max-w-2xl px-4 py-10">
+    <p class="mb-6 text-xs font-semibold uppercase tracking-wide text-emerald-600">Cvičení 04</p>
+    <h1 class="mb-4 text-3xl font-extrabold text-slate-900">Validace formuláře</h1>
+
+    <form class="space-y-4 rounded-2xl bg-white p-6 shadow-md">
+      <!-- Validní email -->
+      <div>
+        <label for="email-ok" class="block font-medium text-slate-700">E-mail (validní)</label>
+        <input id="email-ok" type="email" value="user@example.com" class="mt-2 w-full rounded-lg border-2 border-emerald-500 bg-emerald-50 px-3 py-2 outline-none">
+        <p class="mt-1 text-sm text-emerald-600">✓ E-mail je správný</p>
+      </div>
+
+      <!-- Chybové heslo -->
+      <div>
+        <label for="heslo-chyba" class="block font-medium text-slate-700">Heslo (chyba)</label>
+        <input id="heslo-chyba" type="password" value="123" class="mt-2 w-full rounded-lg border-2 border-red-500 bg-red-50 px-3 py-2 outline-none">
+        <p class="mt-1 text-sm text-red-600">✗ Heslo musí mít minimálně 8 znaků</p>
+      </div>
+
+      <!-- Normální pole -->
+      <div>
+        <label for="jmeno" class="block font-medium text-slate-700">Jméno</label>
+        <input id="jmeno" type="text" placeholder="Zadej jméno" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-slate-500 focus:ring-2 focus:ring-slate-200">
+      </div>
+
+      <button type="submit" class="rounded-lg bg-emerald-600 px-5 py-2 font-semibold text-white transition hover:bg-emerald-500">Ověřit</button>
+    </form>
+  </main>
+</body>
+</html>

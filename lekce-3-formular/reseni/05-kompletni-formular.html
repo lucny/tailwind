@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 05 – Kompletní formulář (ŘEŠENÍ)</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <main class="container mx-auto max-w-3xl px-4 py-10">
+    <p class="mb-6 text-xs font-semibold uppercase tracking-wide text-emerald-600">Cvičení 05</p>
+    <h1 class="mb-4 text-3xl font-extrabold text-slate-900">Registrační formulář</h1>
+
+    <form class="grid gap-6 rounded-2xl bg-white p-6 shadow-md md:grid-cols-2">
+      <!-- Jméno a příjmení -->
+      <div>
+        <label for="jmeno" class="block font-medium text-slate-700">Jméno</label>
+        <input id="jmeno" type="text" placeholder="Jméno" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200">
+      </div>
+      <div>
+        <label for="prijmeni" class="block font-medium text-slate-700">Příjmení</label>
+        <input id="prijmeni" type="text" placeholder="Příjmení" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200">
+      </div>
+
+      <!-- E-mail -->
+      <div>
+        <label for="email" class="block font-medium text-slate-700">E-mail</label>
+        <input id="email" type="email" placeholder="vase@email.cz" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200">
+      </div>
+
+      <!-- Telefon -->
+      <div>
+        <label for="tel" class="block font-medium text-slate-700">Telefon</label>
+        <input id="tel" type="tel" placeholder="+420 7XXXXXXXX" class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200">
+      </div>
+
+      <!-- Zpráva přes oba sloupce -->
+      <div class="md:col-span-2">
+        <label for="message" class="block font-medium text-slate-700">O tobě</label>
+        <textarea id="message" placeholder="Napiš o sobě..." class="mt-2 w-full rounded-lg border border-slate-300 px-3 py-2 outline-none transition focus:border-emerald-500 focus:ring-2 focus:ring-emerald-200"></textarea>
+      </div>
+
+      <!-- Radio -->
+      <fieldset class="md:col-span-2 rounded-lg border border-slate-300 p-4">
+        <legend class="px-1 text-sm font-medium text-slate-700">Pohlaví</legend>
+        <div class="mt-2 space-y-2">
+          <label class="flex items-center gap-2 text-sm"><input type="radio" name="pohlavi" value="m" class="accent-emerald-600"> Muž</label>
+          <label class="flex items-center gap-2 text-sm"><input type="radio" name="pohlavi" value="z" class="accent-emerald-600"> Žena</label>
+        </div>
+      </fieldset>
+
+      <!-- Buttons -->
+      <div class="md:col-span-2 flex gap-3">
+        <button type="submit" class="rounded-lg bg-emerald-600 px-5 py-2 font-semibold text-white transition hover:bg-emerald-500 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-300">Zaslat</button>
+        <button type="reset" class="rounded-lg border border-slate-300 px-5 py-2 font-semibold text-slate-700 transition hover:bg-slate-100 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-300">Zrušit</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>

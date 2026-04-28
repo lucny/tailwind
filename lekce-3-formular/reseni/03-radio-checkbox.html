@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cvičení 03 – Radio a checkbox (ŘEŠENÍ)</title>
+  <link rel="stylesheet" href="../../dist/output.css">
+</head>
+<body class="bg-slate-100 text-slate-800">
+  <main class="container mx-auto max-w-2xl px-4 py-10">
+    <p class="mb-6 text-xs font-semibold uppercase tracking-wide text-emerald-600">Cvičení 03</p>
+    <h1 class="mb-4 text-3xl font-extrabold text-slate-900">Radio a checkbox skupiny</h1>
+
+    <form class="space-y-6 rounded-2xl bg-white p-6 shadow-md">
+      <!-- Radio skupina pohlaví -->
+      <fieldset class="rounded-lg border border-slate-300 p-4">
+        <legend class="px-1 block font-medium text-slate-700">Pohlaví</legend>
+        <div class="mt-2 space-y-2">
+          <label class="flex items-center gap-2 text-sm">
+            <input type="radio" name="pohlavi" value="muz" class="accent-emerald-600">
+            Muž
+          </label>
+          <label class="flex items-center gap-2 text-sm">
+            <input type="radio" name="pohlavi" value="zena" class="accent-emerald-600">
+            Žena
+          </label>
+          <label class="flex items-center gap-2 text-sm">
+            <input type="radio" name="pohlavi" value="jine" class="accent-emerald-600">
+            Jiné
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Checkbox skupina zájmů -->
+      <fieldset class="rounded-lg border border-slate-300 p-4">
+        <legend class="px-1 block font-medium text-slate-700">Zájmy</legend>
+        <div class="mt-2 space-y-2">
+          <label class="flex items-center gap-2 text-sm">
+            <input type="checkbox" name="zajmy" value="sport" class="accent-emerald-600">
+            Sport
+          </label>
+          <label class="flex items-center gap-2 text-sm">
+            <input type="checkbox" name="zajmy" value="umeni" class="accent-emerald-600">
+            Umění
+          </label>
+          <label class="flex items-center gap-2 text-sm">
+            <input type="checkbox" name="zajmy" value="technologie" class="accent-emerald-600">
+            Technologie
+          </label>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="rounded-lg bg-emerald-600 px-5 py-2 font-semibold text-white transition hover:bg-emerald-500">Odeslat</button>
+    </form>
+  </main>
+</body>
+</html>
